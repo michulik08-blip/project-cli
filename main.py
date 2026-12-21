@@ -6,15 +6,15 @@ from pathlib import Path
 # Allows importing the package from the src directory.
 sys.path.insert(0, str(Path(__file__).parent / "src"))
 
-from logprocessor.analyzers.analyzer import LogAnalyzer
-from logprocessor.decorators.decorators import log_calls
-from logprocessor.factories.filters import (
+from src.log_processor.analyzers.analyzer import LogAnalyzer
+from src.log_processor.decorators.decorators import log_calls
+from src.log_processor.factories.filters import (
     create_keyword_filter,
     create_level_filter
 )
-from logprocessor.logger import setup_logging
-from logprocessor.models.log_entry import LogEntry
-from logprocessor.pipeline.processor import LogProcessor
+from src.log_processor.logger import setup_logging
+from src.log_processor.models.log_entry import LogEntry
+from src.log_processor.pipeline.processor import LogProcessor
 
 
 def parse_arguments():
@@ -25,14 +25,14 @@ def parse_arguments():
     parser.add_argument(
         "-i", "--input",
         type=Path,
-        default=Path("data/input.log"),
+        default=Path("data/input.txt"),
         help="Path to the input log file"
     )
 
     parser.add_argument(
         "-o", "--output",
         type=Path,
-        default=Path("data/output.log"),
+        default=Path("data/app.log"),
         help="Path to the output file"
     )
 
