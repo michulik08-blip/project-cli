@@ -2,5 +2,3 @@ data/output.txt
 data/app.log
 
 __pycache__*
-
-pytest.ini
