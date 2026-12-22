@@ -1,4 +1,18 @@
+
+__pycache__/
+*.py[cod]
+
+.pytest_cache/
+.coverage
+htmlcov/
+
 data/output.txt
+data/errors.txt
 data/app.log
 
-__pycache__*
+htmlcov/
+
+conspect.md
+
+venv/
+.venv/
