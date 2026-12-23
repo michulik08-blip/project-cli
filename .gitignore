@@ -14,5 +14,7 @@ htmlcov/
 
 conspect.md
 
+examples/demo_usage.sh
+
 venv/
 .venv/
